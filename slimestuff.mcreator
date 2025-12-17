@@ -1,0 +1,321 @@
+{
+  "id_map": {},
+  "mod_elements": [
+    {
+      "name": "KeepingTable",
+      "type": "block",
+      "sortid": 1,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "sticky_worker"
+    },
+    {
+      "name": "SlimeOre",
+      "type": "block",
+      "sortid": 2,
+      "compiles": false,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "slime_ore"
+    },
+    {
+      "name": "EnderSlime",
+      "type": "item",
+      "sortid": 3,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "ender_slime"
+    },
+    {
+      "name": "EnderSlimeOre",
+      "type": "block",
+      "sortid": 3,
+      "compiles": false,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "ender_slime_ore"
+    },
+    {
+      "name": "CraftTable",
+      "type": "recipe",
+      "sortid": 4,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {}
+    },
+    {
+      "name": "Slime",
+      "type": "recipe",
+      "sortid": 5,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {}
+    },
+    {
+      "name": "SmeltEnderSlime",
+      "type": "recipe",
+      "sortid": 6,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {}
+    },
+    {
+      "name": "HandMadeSlime",
+      "type": "item",
+      "sortid": 7,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "hand_made_slime"
+    },
+    {
+      "name": "SlimeSoap",
+      "type": "recipe",
+      "sortid": 7,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {}
+    },
+    {
+      "name": "Sstick",
+      "type": "item",
+      "sortid": 8,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "slime_stick"
+    },
+    {
+      "name": "SlimeSword",
+      "type": "item",
+      "sortid": 9,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "slime_sword"
+    },
+    {
+      "name": "Ssrc",
+      "type": "recipe",
+      "sortid": 10,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {}
+    },
+    {
+      "name": "EnderSlimeBlock",
+      "type": "block",
+      "sortid": 11,
+      "compiles": false,
+      "locked_code": false,
+      "ids": {}
+    },
+    {
+      "name": "StickyTableGUI",
+      "type": "gui",
+      "sortid": 14,
+      "compiles": false,
+      "locked_code": false,
+      "ids": {}
+    },
+    {
+      "name": "KeepingTableOnBlockRightClicked",
+      "type": "procedure",
+      "sortid": 15,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "KeepingTableUpdateTick",
+      "type": "procedure",
+      "sortid": 16,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ]
+      }
+    },
+    {
+      "name": "SlimePickaxe",
+      "type": "item",
+      "sortid": 17,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "slime_pickaxe"
+    },
+    {
+      "name": "Spx",
+      "type": "recipe",
+      "sortid": 18,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {}
+    },
+    {
+      "name": "Soap",
+      "type": "item",
+      "sortid": 19,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "soap"
+    },
+    {
+      "name": "Soapbottle",
+      "type": "recipe",
+      "sortid": 20,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "soapbottle"
+    },
+    {
+      "name": "Cleaning",
+      "type": "achievement",
+      "sortid": 21,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "cleaning"
+    },
+    {
+      "name": "Rootslime",
+      "type": "achievement",
+      "sortid": 22,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "rootslime"
+    },
+    {
+      "name": "Handslime",
+      "type": "achievement",
+      "sortid": 23,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "handslime"
+    },
+    {
+      "name": "Slimearmor",
+      "type": "armor",
+      "sortid": 24,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "slimearmor",
+      "metadata": {
+        "eh": true,
+        "el": true,
+        "eb": true,
+        "ec": true
+      }
+    },
+    {
+      "name": "EndSlime",
+      "type": "livingentity",
+      "sortid": 25,
+      "compiles": false,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "end_slime"
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "language_map": {
+    "en_us": {
+      "block.slimestuff.sticky_worker": "Sticky Table",
+      "block.slimestuff.ender_slime_ore": "Ender Slime Ore",
+      "item.slimestuff.hand_made_slime": "Artificial Slime",
+      "item.slimestuff.slime_pickaxe": "Slime Pickaxe",
+      "advancements.cleaning.descr": "Craft soap",
+      "item.slimestuff.end_slime_spawn_egg": "Ender Slime Spawn Egg",
+      "block.slimestuff.ender_slime_block": "Ender Slime Block",
+      "item.slimestuff.slime_stick": "Slime Stick",
+      "block.slimestuff.slime_ore": "Slime Ore",
+      "advancements.handslime.descr": "Craft artificial slime",
+      "item.slimestuff.slimearmor_chestplate": "Slime Body",
+      "item.slimestuff.ender_slime": "Ender Slime",
+      "item.slimestuff.soap": "Soap",
+      "item.slimestuff.slimearmor_boots": "Slime Boots",
+      "advancements.cleaning.title": "Cleaning",
+      "item.slimestuff.end_slime": "Ender Slime Spawn Egg",
+      "block.slimestuff.enderslimeblock": "Ender Slime Block",
+      "entity.slimestuff.end_slime": "Ender Slime",
+      "advancements.rootslime.title": "Finding slime",
+      "item.slimestuff.slimearmor_helmet": "Slime Helmet",
+      "item.slimestuff.slime_sword": "Slime Sword",
+      "advancements.handslime.title": "Slime Tutorial",
+      "item.slimestuff.slimearmor_leggings": "Slime Leggings",
+      "advancements.rootslime.descr": "Slime is a very useful material in many situations."
+    }
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "slimestuff",
+    "modName": "SlimeStuff",
+    "version": "1.0.0",
+    "author": "Prénom, MCreator",
+    "websiteURL": "https://mcreator.net",
+    "disableForgeVersionCheck": true,
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "forge-1.16.5",
+    "modElementsPackage": "net.mcreator.slimestuff",
+    "lockBaseModFiles": false
+  },
+  "mcreatorVersion": 202100236710
+}
